@@ -97,4 +97,4 @@ The objective of this project is to demonstrate practical knowledge of:
 
 This project is prepared for learning, reference and portfolio purposes only.
 
-All values and equipment ratings are assumed. This drawing is not a certified electrical design. Actual installation requires detailed engineering calculations, compliance with applicable Indian Standards and verification by a qualified electrical engineer.
+All values and equipment ratings are assumed. 
